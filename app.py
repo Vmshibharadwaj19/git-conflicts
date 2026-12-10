@@ -1,5 +1,6 @@
 print("hello")
 
-message = "Changed from main branch-22"
+message = "Updated by main branch"
+print(message)
 
 
