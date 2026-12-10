@@ -1,4 +1,4 @@
 print("hello")
 
-print("Mr trump")
+print("trump")
 
