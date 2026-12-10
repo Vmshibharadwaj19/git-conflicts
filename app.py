@@ -1,7 +1,6 @@
 print("hello")
 
-print("hello")
-
-print("Production value from main")
+message = "Updated by main branch"
+print(message)
 
 
